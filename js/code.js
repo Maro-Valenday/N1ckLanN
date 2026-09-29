@@ -9,7 +9,7 @@ const translations = {
         "discord-sights": "Discord HUB THUNDER",
         "discord-sights-description": "Прицелы из моих видео и наше сообщество.",
 
-        "boosty-title": "Boosty HUB THUNDER",
+        "boosty-title": "Boosty N1ckLanN",
         "boosty-description": "Поддержите проект и получите Premium-доступ.",
 
         "tiktok-title": "TikTok War Thunder Toaster",
@@ -47,7 +47,7 @@ const translations = {
         "discord-sights": "Discord HUB THUNDER",
         "discord-sights-description": "Crosshairs from my videos and our community.",
 
-        "boosty-title": "Boosty HUB THUNDER",
+        "boosty-title": "Boosty N1cklanN",
         "boosty-description": "Support the project and unlock Premium access.",
 
         "tiktok-title": "TikTok War Thunder Toaster",
