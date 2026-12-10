@@ -34,7 +34,10 @@ const translations = {
         "telegram-description": "Мой Telegram-канал.",
 
         "discord-title": "♂300 Buckssss♂",
-        "discord-description": "Мой Discord-сервер и сообщество."
+        "discord-description": "Мой Discord-сервер и сообщество.",
+
+        "github-title": "Maro-Valenday",
+        "github-description": "Моя страница GitHub"
     },
 
     en: {
@@ -72,7 +75,10 @@ const translations = {
         "telegram-description": "My Telegram channel.",
 
         "discord-title": "♂300 Buckssss♂",
-        "discord-description": "My Discord server and community."
+        "discord-description": "My Discord server and community.",
+
+        "github-title": "Maro-Valenday",
+        "github-description": "My GitHub page"
     }
 }
 
